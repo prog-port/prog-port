@@ -1,43 +1,150 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-  <meta charset="UTF-8">
-  <title>Portfolio - 作品集</title>
-  <style>
-    body { font-family: sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; background: #f5f7f9; }
-    .card { background: white; padding: 20px; border-radius: 10px; margin-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
-    .btn { display: inline-block; padding: 8px 16px; background: #2ea44f; color: white; text-decoration: none; border-radius: 6px; margin-right: 10px; }
-    .btn-sub { background: #586069; }
-  </style>
-</head>
-<body>
-  <h1>作品集 (Portfolio)</h1>
-  <p>C++ (Siv3D) などで制作したシミュレーション・ミニゲーム集です。ブラウザ上でそのまま動作します。</p>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="discription" content="プログラミングの作品集を乗せるためのサイトです。ポートフォリオとして活用します。">
+        <title>Programming Portfolio: トップページ</title>
+        <link rel="stylesheet" href="./site/css/normalize.css">
+        <link rel="stylesheet" href="./site/css/style.css">
+    </head>
+    <body class="index">
+        <header>
+            <!--
+            <h1><a href="index.html">
+            <pre>
+ ____    ____    _____   ____              ____    _____   ____    ______   
+/\  _`\ /\  _`\ /\  __`\/\  _`\           /\  _`\ /\  __`\/\  _`\ /\__  _\  
+\ \ \L\ \ \ \L\ \ \ \/\ \ \ \L\_\         \ \ \L\ \ \ \/\ \ \ \L\ \/_/\ \/  
+ \ \ ,__/\ \ ,  /\ \ \ \ \ \ \L_L   _______\ \ ,__/\ \ \ \ \ \ ,  /  \ \ \  
+  \ \ \/  \ \ \\ \\ \ \_\ \ \ \/, \/\______\\ \ \/  \ \ \_\ \ \ \\ \  \ \ \ 
+   \ \_\   \ \_\ \_\ \_____\ \____/\/______/ \ \_\   \ \_____\ \_\ \_\ \ \_\
+    \/_/    \/_/\/ /\/_____/\/___/            \/_/    \/_____/\/_/\/ /  \/_/
 
-  <div class="card">
-    <h2>1. モンテカルロ法シミュレーター</h2>
-    <p>ランダムな点のプロットから円周率 π の近似値をリアルタイムに算出するシミュレーションです（SmoothDamp による数値補間・FPS表示実装）。</p>
-    <a class="btn" href="./montecarlo/">ブラウザで動かす</a>
-    <a class="btn btn-sub" href="https://github.com/prog-port/prog-port/tree/main/src/montecarlo" target="_blank">ソースコード</a>
-    <a class="btn btn-sub" href="https://github.com/prog-port/prog-port/blob/main/docs/montecarlo.md" target="_blank">説明書</a>
-  </div>
+            </pre>
+            </a></h1> -->
+            
+            <nav>
+                <ul>
+                <li><a href="index.html">
+                    ホーム
+                </a></li>
+                <li><a href="./site/aboutme.html">
+                    自己紹介
+                </a></li>
+                <li><a href="/site/blog.html">
+                    作品集
+                </a></li>
+                <li><a href="site/portfolio.html">
+                    ブログ
+                </a></li>
+                <li><a href="site/links.html">
+                    リンク集
+                </a></li>
+            </ul>
+            </nav> 
+        </header>
+        <main>
+            <h1>
+                <pre class="PROGRAMMING">
+ ____    ____    _____   ____    ____    ______                    ______   __  __  ____      
+/\  _`\ /\  _`\ /\  __`\/\  _`\ /\  _`\ /\  _  \  /'\_/`\  /'\_/`\/\__  _\ /\ \/\ \/\  _`\    
+\ \ \L\ \ \ \L\ \ \ \/\ \ \ \L\_\ \ \L\ \ \ \L\ \/\      \/\      \/_/\ \/ \ \ `\\ \ \ \L\_\  
+ \ \ ,__/\ \ ,  /\ \ \ \ \ \ \L_L\ \ ,  /\ \  __ \ \ \__\ \ \ \__\ \ \ \ \  \ \ , ` \ \ \L_L  
+  \ \ \/  \ \ \\ \\ \ \_\ \ \ \/, \ \ \\ \\ \ \/\ \ \ \_/\ \ \ \_/\ \ \_\ \__\ \ \`\ \ \ \/, \
+   \ \_\   \ \_\ \_\ \_____\ \____/\ \_\ \_\ \_\ \_\ \_\\ \_\ \_\\ \_\/\_____\\ \_\ \_\ \____/
+    \/_/    \/_/\/ /\/_____/\/___/  \/_/\/ /\/_/\/_/\/_/ \/_/\/_/ \/_/\/_____/ \/_/\/_/\/___/ 
 
-  <!-- 2作目ができたら、上の <div class="card">...</div> をコピペして増やすだけ -->
+                </pre>
+                <pre class="PORTFOLIO">
+ ____    _____   ____    ______  ____    _____   __     ______   _____      
+/\  _`\ /\  __`\/\  _`\ /\__  _\/\  _`\ /\  __`\/\ \   /\__  _\ /\  __`\    
+\ \ \L\ \ \ \/\ \ \ \L\ \/_/\ \/\ \ \L\_\ \ \/\ \ \ \  \/_/\ \/ \ \ \/\ \   
+ \ \ ,__/\ \ \ \ \ \ ,  /  \ \ \ \ \  _\/\ \ \ \ \ \ \  __\ \ \  \ \ \ \ \  
+  \ \ \/  \ \ \_\ \ \ \\ \  \ \ \ \ \ \/  \ \ \_\ \ \ \L\ \\_\ \__\ \ \_\ \ 
+   \ \_\   \ \_____\ \_\ \_\ \ \_\ \ \_\   \ \_____\ \____//\_____\\ \_____\
+    \/_/    \/_____/\/_/\/ /  \/_/  \/_/    \/_____/\/___/ \/_____/ \/_____/
 
-  <div class="card">
-    <h2>2. ボイド（群衆）シミュレーター</h2>
-    <p>「分離・整列・結合」の3つの単純なルールから鳥や魚の群れの動きを再現する人工生命シミュレーションです。個体数・視界半径・各重みのリアルタイム調整や、マウスカーソルを「エサ」「捕食者」に見立てたインタラクティブな操作を実装しています。</p>
-    <a class="btn" href="./boids/">ブラウザで動かす</a>
-    <a class="btn btn-sub" href="https://github.com/prog-port/prog-port/tree/main/src/boids" target="_blank">ソースコード</a>
-    <a class="btn btn-sub" href="https://github.com/prog-port/prog-port/blob/main/docs/boids.md" target="_blank">説明書</a>
-  </div>
-
-  <div class="card">
-    <h2>3. トレジャーハントゲーム</h2>
-    <p>執筆中</p>
-    <a class="btn" href="./treasure_hunter/">ブラウザで動かす</a>
-    <a class="btn btn-sub" href="https://github.com/prog-port/prog-port/tree/main/src/boids" target="_blank">ソースコード</a>
-    <!--<a class="btn btn-sub" href="https://github.com/prog-port/prog-port/blob/main/docs/boids.md" target="_blank">説明書</a>-->
-  </div>
-</body>
+                </pre>
+            </h1>
+            <section>
+            <h2>
+                このサイトについて
+            </h2>
+            <p>
+                このサイトは私が個人で制作したプログラミングの作品をポートフォリオとしてまとめたものです。
+                <br>研究で使用したコードや、趣味で制作したシミュレーションやミニゲームを載せています。
+                <br>言語はPythonやC++で記述し、C++ではライブラリとしてSiv3Dを使用しています。
+                <br>日々の学習や進捗の記録もブログとして不定期に更新していくつもりです。
+            </p>
+            </section>
+            <section class="update">
+                <h2>
+                    更新情報
+                </h2>
+                <dl>
+                    <dt>
+                        2026-12-26
+                    </dt>
+                    <dd>
+                        サイトをリニューアルしました。
+                    </dd>
+                </dl>
+            </section>
+            <section class="site">
+                <h2>
+                    サイト一覧
+                </h2>
+                <table>
+                    <tr>
+                        <th><a href="index.html">
+                            トップページ
+                        </a></th>
+                        <td>
+                            このページです。
+                        </td>
+                    </tr>
+                    <tr>
+                        <th><a href="site/aboutme.html">
+                            自己紹介
+                        </a></th>
+                        <td>
+                            経歴や趣味、学習中の内容を記載しています。
+                        </td>
+                    </tr>
+                    <tr>
+                        <th><a href="site/portfolio.html">
+                            作品集
+                        </a></th>
+                        <td>
+                            制作した作品の一覧です。
+                        </td>
+                    </tr>
+                    <tr>
+                        <th><a href="site/blog.html">
+                            ブログ
+                        </a></th>
+                        <td>
+                            日々の進捗や学習状況について更新します。
+                        </td>
+                    </tr>
+                    <tr>
+                        <th><a href="site/links.html">
+                            リンク集
+                        </a></th>
+                        <td>
+                            このページ以外の別のサービスへのリンクです。
+                        </td>
+                    </tr>
+                </table>
+            </section>
+        </main>
+    <footer>
+        <h1>
+            <a href="index.html">
+                トップへ戻る
+            </a>
+        </h1>
+    </footer>
+    </body>
+        
 </html>

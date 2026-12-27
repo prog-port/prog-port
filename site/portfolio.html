@@ -7,7 +7,7 @@
         <link rel="stylesheet" href="css/normalize.css">
         <link rel="stylesheet" href="css/style.css">
     </head>
-    <body class="index">
+    <body class="portfolio">
         <header>
             <!--
             <h1><a href="index.html">
@@ -47,11 +47,45 @@
            <h2>
             作品集
            </h2>
-           <p>執筆中<br>過去のサイトは<a href="index.html">こちら</a></p>
+           <p>過去に制作したプログラミングの作品集を載せます。現在は主にC++(Siv3D)を使用していますが、研究で使用していたPython等のプログラムも掲載します。</p>
+           <dl>
+            <div class="card">
+            <dt>
+                モンテカルロ法による円周率導出シミュレーション
+            </dt>
+            <dd>
+                ランダムな点のプロットから円周率 π の近似値をリアルタイムに算出するシミュレーションです（SmoothDamp による数値補間・FPS表示実装）。
+            </dd>
+            <a href="../montecarlo/" class="play_btn">ブラウザで遊ぶ</a>
+            <a href="https://github.com/prog-port/prog-port/tree/main/src/montecarlo" class="sub_btn">ソースコード</a>
+            <a href="https://github.com/prog-port/prog-port/blob/main/docs/montecarlo.md" class="sub_btn">説明書</a>
+           </div>
+            <div class="card">
+                <dt>
+                    ボイド（群衆）シミュレーター
+                </dt>
+                <dd>
+                    「分離・整列・結合」の3つの単純なルールから鳥や魚の群れの動きを再現する人工生命シミュレーションです。個体数・視界半径・各重みのリアルタイム調整や、マウスカーソルを「エサ」「捕食者」に見立てたインタラクティブな操作を実装しています。
+                </dd>
+                <a href="../boids/" class="play_btn">ブラウザで遊ぶ</a>
+            <a href="https://github.com/prog-port/prog-port/tree/main/src/boids" class="sub_btn">ソースコード</a>
+            <a href="https://github.com/prog-port/prog-port/blob/main/docs/boids.md" class="sub_btn">説明書</a>
+            </div>
+            <div class="card">
+                <dt>
+                    トレジャーハントゲーム
+                </dt>
+                <dd>
+                    執筆中
+                </dd>
+                <a href="../treasure_hunter/" class="play_btn">ブラウザで遊ぶ</a>
+            <a href="https://github.com/prog-port/prog-port/tree/main/src/treasure_hunter" class="sub_btn">ソースコード</a>
+            
+            </div>
         </main>
         <footer>
         <h1>
-            <a href="aboutme.html">
+            <a href="portfolio.html">
                 トップへ戻る
             </a>
         </h1>

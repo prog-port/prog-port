@@ -135,7 +135,18 @@ main div.caption{
 /*index*/
 body.index main section.update dl{
     margin:20px;
-    display: flex;
+}
+body.index main section.update dl dt{
+    width:20%;
+    float: left;
+    clear:both;
+    margin-bottom:20px;
+    border-bottom: 1px solid aqua;
+}
+body.index main section.update dl dd{
+    width:80%;
+    margin-bottom:20px;
+    border-bottom: 1px solid aqua;
 }
 
 

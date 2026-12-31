@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="discription" content="プログラミングの作品集を乗せるためのサイトです。ポートフォリオとして活用します。">
+        <title>Programming Portfolio: Boids|説明書</title>
+        <link rel="stylesheet" href="../site/css/normalize.css">
+        <link rel="stylesheet" href="../site/css/style.css">
+    </head>
+    <body class="docs">
+        <header>
+            <nav>
+                <ul>
+                <li><a href="../index.html">
+                    ホーム
+                </a></li>
+                <li><a href="../site/aboutme.html">
+                    自己紹介
+                </a></li>
+                <li><a href="../site/portfolio.html">
+                    作品集
+                </a></li>
+                <li><a href="../site/blog.html">
+                    ブログ
+                </a></li>
+                <li><a href="../site/links.html">
+                    リンク集
+                </a></li>
+            </ul>
+            </nav> 
+        </header>
+        <main>
+            <h2>
+                ボイド（群衆）シミュレーション
+            </h2>
+            <h3>
+                概要
+            </h3>
+            <p>
+                「分離・整列・結合」の3つの単純なルールから、鳥や魚の群れの自律的な動きを再現する人工生命シミュレーションです。
+            </p>
+            <h3>
+                アルゴリズム（3つの基本ルール）
+            </h3>
+            <p>
+                各個体は自身の視界半径内にいる周囲の仲間のみを参照し、毎フレーム以下の3つの加速度を合成して移動します。
+                <dl>
+                    <dt>
+                        分離（Separation）
+                    </dt>
+                    <dd>
+                        周囲の個体と衝突しないよう、距離の2乗に反比例する反発力で離れる
+                    </dd>
+                    <dt>
+                        整列（Alignment）
+                    </dt>
+                    <dd>
+                        視界内の仲間の平均速度ベクトルに自身の向き・速さを合わせる
+                    </dd>
+                    <dt>
+                        結合（Cohesion）
+                    </dt>
+                    <dd>
+                        視界内の仲間の平均座標（重心）に向かって移動する
+                    </dd>
+                </dl>
+            </p>
+            <h3>
+                操作方法
+            </h3>
+            <p>
+                <dl>
+                    <dt>
+                        N
+                    </dt>
+                    <dd>
+                        画面内の個体数（1〜200）を変更します
+                    </dd>
+                    <dt>
+                        視界半径
+                    </dt>
+                    <dd>
+                        個体が周囲の仲間を認識する範囲を調整します
+                    </dd>
+                    <dt>
+                        分散度 / 整列度 / 集合度
+                    </dt>
+                    <dd>
+                        3つの基本ルールの重みづけをリアルタイムに調整します
+                    </dd>
+                    <dt>
+                        壁ポテ
+                    </dt>
+                    <dd>
+                        領域の端から受ける反発ポテンシャル（<code>EaseInQuint</code> による滑らかな減速・旋回）の強さを変更します
+                    </dd>
+                    <dt>
+                        マウス / ラジオボタン（None / エサ / 捕食者）
+                    </dt>
+                    <dd>
+                        マウスカーソルに対する誘引・回避の強さとモードを切り替えます
+                    </dd>
+                    <dt>
+                        位置リセット / 数値リセット
+                    </dt>
+                    <dd>
+                        個体の初期配置、および各パラメータをデフォルト値に戻します
+                    </dd>
+                </dl>
+            </p>
+            <h3>
+                実装のポイント
+            </h3>
+            <ul>
+                <li>
+                    <code>Array&lt;Boid*&gt;</code>を用いて視界内の個体参照をポインタで管理し、毎フレームのオブジェクトコピーを削減しています。
+                </li>
+                <li>
+                    速度ベクトルの時間変化として加速度ベクトルを定義し、アルゴリズムの基本3ルールによる変分を加算する形で表現しています。
+                </li>
+                <li>
+                    進行方向（赤＝頭部、青＝尾部）のグラデーションおよび右下の凡例表示で、群れの向きを視覚化しています。
+                </li>
+            </ul>
+            <div class="docs_foot">
+                <ul>
+                    <li>
+                        制作日: 2026-12-06　改訂: 2026-12-31
+                    </li>
+                    <li>
+                        Powered by <a href="https://siv3d.github.io/">Siv3D</a> (<a href="https://siv3d.jp/web/license/0.6.6/license.html)">Third-party Licenses</a>)
+                    </li>
+                </ul>
+            </div>
+        </main>
+    </body>
+    <footer>
+        <h1>
+            <a href="aboutme.html">
+                トップへ戻る
+            </a>
+        </h1>
+    </footer>
+</html>

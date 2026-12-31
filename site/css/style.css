@@ -132,6 +132,15 @@ main div.caption{
     text-decoration: line-through;
 }
 
+main code{
+  background-color: #f1f3f5;
+  color: black;
+  padding: 0.2em 0.4em;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 0.9em;
+}
+
 /*index*/
 body.index main section.update dl{
     margin:20px;
@@ -267,18 +276,50 @@ body.portfolio main dl div.card a.sub_btn:visited{
 body.portfolio main dl div.card a.sub_btn:hover{
     opacity:0.5;
 }
-/*aboutme*/
+/*aboutme docs*/
 
-body.aboutme main p{
+body.aboutme main p,
+body.docs main p{
     margin-left: 20px;
 }
-body.aboutme main h3{
+body.aboutme main h3,
+body.docs main h3{
     border-left: 4px solid aqua;
     padding-left: 10px;
 }
 body.aboutme main div.caption{
     margin-left:20px;
 }
+
+/*docs*/
+body.docs main dl,
+body.docs main ul{
+    margin-left:20px;
+}
+body.docs main dl dt{
+    margin-bottom:10px;
+    font-weight: bold;
+}
+body.docs main dl dd{
+    margin-bottom:20px;
+}
+body.docs main ul li{
+    margin-bottom:20px;
+}
+body.docs main dl dt::before{
+    content:"■";
+    margin-right: 0.2em;
+    color:black;
+}
+body.docs main div.docs_foot{
+    border-top:1px solid aqua;
+    font-size:15px;
+    text-align: right;
+}
+body.docs main div.docs_foot ul{
+    list-style-type:none ;
+}
+
 /*links*/
 body.links main dl{
     margin-left:20px;
@@ -286,6 +327,7 @@ body.links main dl{
 body.links main dl dt{
     margin-bottom:10px;
 }
+
 body.links main dl dd{
     margin-bottom:20px;
 }
